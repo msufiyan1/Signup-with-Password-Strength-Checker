@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Beautiful Auth</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="login-card">
+            <!-- Header -->
+            <div class="header">
+                <h1 class="title">Welcome Back</h1>
+                <p class="subtitle">Sign in to your account</p>
+            </div>
+
+            <!-- Login Form -->
+            <form class="login-form">
+                <!-- Email Input -->
+                <div class="input-group">
+                    <label for="email" class="label">Email</label>
+                    <input
+                        type="email"
+                        id="email"
+                        class="input"
+                        placeholder="Enter your email"
+                        required
+                    />
+                </div>
+
+                <!-- Password Input -->
+                <div class="input-group">
+                    <label for="password" class="label">Password</label>
+                    <input
+                        type="password"
+                        id="password"
+                        class="input"
+                        placeholder="Enter your password"
+                        pattern="^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@$!%*?&])[A-Za-z\d@$!%*?&]{8,}$"
+                        minlength="8"
+                        required
+                    />
+                    
+                    <!-- Password Strength Indicator -->
+                    <div class="strength-indicator">
+                        <div class="strength-header">
+                            <span class="strength-label">Password Strength</span>
+                            <span class="strength-text" id="strength-text"></span>
+                        </div>
+                        
+                        <!-- Strength Bars -->
+                        <div class="strength-bars">
+                            <div class="strength-bar" id="b1">
+                                <div class="strength-fill strength-bar-1" ></div>
+                            </div>
+                            <div class="strength-bar" id="b2">
+                                <div class="strength-fill strength-bar-2" ></div>
+                            </div>
+                            <div class="strength-bar" id="b3">
+                                <div class="strength-fill strength-bar-3" ></div>
+                            </div>
+                            <div class="strength-bar"  id="b4">
+                                <div class="strength-fill strength-bar-4"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Remember Me -->
+                <div class="checkbox-group">
+                    <input type="checkbox" id="remember" class="checkbox" />
+                    <label for="remember" class="checkbox-label">Remember me</label>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="submit-btn">
+                    Sign In
+                </button>
+
+                <!-- Forgot Password Link -->
+                <div class="forgot-password">
+                    <a href="#" class="forgot-link">Forgot your password?</a>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <script src="./script.js"></script>
+</body>
+</html>
